@@ -9,11 +9,13 @@ Pour continuer à jouer à *Ratchet & Clank: Ranger Rumble* après la fermeture 
 **Il est recommandé d'installer Python 3.15 avant.**
 
 
-## iPhone et Android
+## iPhone, Android et ordinateur
 
 - **La copie de sauvegarde se fait uniquement sur iPhone ou iPad.**
 - **Le jeu hors ligne marche sur Android, et sur iPhone et iPad (essai).**
 - **Une sauvegarde copiée depuis l'iPhone continue dans le jeu hors ligne.**
+- **Le jeu hors ligne marche aussi sur un Mac à puce Apple et sous Windows 10 ou 11 (première
+  version, peut être très instable).**
 
 ## Ce que fait l'outil
 
@@ -29,6 +31,9 @@ Le launcher a une section **Android** et une section **iOS**, avec les quatre m�
    Depuis un fichier, une copie ou le téléphone lui-même.
 4. **Mettre à jour le jeu** : une nouvelle version du jeu par-dessus l'ancienne, sans perdre la
    progression. Le jeu hors ligne annonce les nouvelles versions dans sa boîte de réception.
+
+La section **Ordinateur** prépare et lance le jeu sur le Mac ou le PC Windows lui-même (voir
+[Mac et Windows](#mac-et-windows-première-version)).
 
 Le launcher lui-même se met à jour dans **Réglages > Mises à jour**.
 
@@ -93,7 +98,8 @@ Tout le jeu marche sans serveur : boutique, missions, événements, Voie du Rang
 **Il est recommandé d'installer Python 3.15 avant.**
 
 Il faut aussi le jeu officiel 1.10.4 (`.xapk`, `.apkm` ou `.apk` complet), 5 Go libres, et un
-téléphone ou une tablette Android 64 bits (Android 7.1 ou plus récent), ou un iPhone ou un iPad.
+téléphone ou une tablette Android 64 bits (Android 7.1 ou plus récent), un iPhone ou un iPad, ou
+un Mac ou un PC Windows.
 
 ## iPhone et iPad (essai)
 
@@ -129,6 +135,22 @@ est gardée.
 
 **Mettre à jour le jeu**
 iOS > **Mises à jour** > **Mettre à jour le jeu**, puis refaire l'étape 4. La progression est gardée.
+
+## Mac et Windows (première version)
+
+Le jeu tourne sur l'ordinateur lui-même, dans la section **Ordinateur** du launcher. Première
+version pour ordinateur : le jeu peut être très instable.
+
+Il faut : un Mac à puce Apple (M1 ou plus récent), ou Windows 10 ou 11 en 64 bits.
+
+1. Ordinateur > **Préparer le jeu** : choisir le jeu officiel 1.10.4 et une sauvegarde (ou
+   **Nouvelle partie**). Quelques minutes, une seule fois.
+2. **Jouer** : au clavier et à la souris.
+3. **Injecter la sauvegarde** : le jeu reprend une autre sauvegarde à sa prochaine ouverture, sans
+   tout préparer à nouveau. La progression actuelle est gardée dans les copies.
+
+L'éditeur de sauvegarde est aussi dans la section Ordinateur. Windows : l'option **Démarrer en
+plein écran**.
 
 ## Le jeu officiel
 

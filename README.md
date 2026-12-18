@@ -9,11 +9,13 @@ Windows and macOS, in English, French, Spanish, German, Italian and Portuguese.
 **Installing Python 3.15 beforehand is recommended.**
 
 
-## iPhone and Android
+## iPhone, Android and computer
 
 - **The save copy works on iPhone or iPad only.**
 - **The offline game runs on Android, and on iPhone and iPad (trial).**
 - **A save copied from the iPhone carries on in the offline game.**
+- **The offline game also runs on a Mac with an Apple chip and on Windows 10 or 11 (first version,
+  may be very unstable).**
 
 ## What the tool does
 
@@ -28,6 +30,9 @@ The launcher has an **Android** section and an **iOS** section, with the same fo
    the phone itself.
 4. **Update the game**: a new game version over the old one, without losing progress. The offline
    game announces new versions in its Inbox.
+
+The **Computer** section prepares and plays the game on the Mac or Windows PC itself (see
+[Mac and Windows](#mac-and-windows-first-version)).
 
 The launcher itself updates from **Settings > Updates**.
 
@@ -91,7 +96,7 @@ The whole game works offline: shop, missions, events, Ranger Road, friends.
 **Installing Python 3.15 beforehand is recommended.**
 
 You also need the official 1.10.4 game (`.xapk`, `.apkm` or a complete `.apk`), 5 GB free, and a
-64-bit Android phone or tablet (Android 7.1 or newer), or an iPhone or iPad.
+64-bit Android phone or tablet (Android 7.1 or newer), an iPhone or iPad, or a Mac or Windows PC.
 
 ## iPhone and iPad (trial)
 
@@ -122,6 +127,21 @@ With a free Apple Account, the app stops after 7 days: do step 4 again. Progress
 
 **Update the game**
 iOS > **Updates** > **Update the game**, then step 4 again. Progress is kept.
+
+## Mac and Windows (first version)
+
+The game runs on the computer itself, in the launcher's **Computer** section. First version for
+computers: the game may be very unstable.
+
+You need: a Mac with an Apple chip (M1 or newer), or Windows 10 or 11 in 64 bits.
+
+1. Computer > **Prepare the game**: choose the official game 1.10.4 and a save (or **New game**).
+   A few minutes, only once.
+2. **Play**: with keyboard and mouse.
+3. **Inject the save**: the game takes another save at its next start, without preparing it again.
+   The current progress is kept in the copies.
+
+The save editor is also in the Computer section. Windows: the **Start in full screen** option.
 
 ## The official game
 
